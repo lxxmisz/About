@@ -21,7 +21,7 @@ My disorders heavily play a role in the way I act.\
 Healing him since 13.06. Do C+H, don't be scared.
 
   
-[rentry](https://rentry.co/lxxmiszptinfo) - [atabook](https://lxxmisz.atabook.org/) - [art commissions](https://lxxmisz.carrd.co/)\
+[rentry](https://rentry.co/lxxmiszptinfo) - [atabook](https://lxxmisz.atabook.org/) - [color my tree](https://colormytree.me/2026/01M8QE4DEDH46RJ95W1810E857) - [art commissions](https://lxxmisz.carrd.co/)\
 (I'll swap the rentry for fluffle soon)
 
 <img src="https://pixelsafari.neocities.org/dividers/weather_buildings/ice.gif" height=300>
